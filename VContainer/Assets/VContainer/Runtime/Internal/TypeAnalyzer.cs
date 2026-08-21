@@ -303,7 +303,7 @@ namespace VContainer.Internal
                         {
                             if (Contains(injectFields, fieldInfo))
                             {
-                                var message = $"Duplicate injection found for field: {fieldInfo}";
+                                var message = $"Duplicate injection found for field: {type}::{fieldInfo}";
                                 throw new VContainerException(type, message);
                             }
 
